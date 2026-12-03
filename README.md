@@ -22,7 +22,7 @@ I build full-stack applications, integrate APIs, automate business processes and
 
 ## Professional Experience
 
-### ERPLY — Web Developer
+### ERPLY — Full-Stack Developer
 June 2024 – October 2026
 
 - ERP, retail and accounting SaaS development
