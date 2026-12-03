@@ -1,16 +1,86 @@
-## Hi there 👋
 
-<!--
-**delimka/delimka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Vlad Baldin
 
-Here are some ideas to get you started:
+**Full-Stack Developer | ERP & E-commerce | Data Analytics**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Software developer based in Estonia with 4+ years of development experience, including 2.5 years working on commercial ERP and retail applications.
+
+I build full-stack applications, integrate APIs, automate business processes and work with complex data-driven systems.
+
+## Commercial Projects
+
+| Project | Area |
+|---|---|
+| [ERPLY Stocktake](https://erply.com/stocktake) | Inventory management and barcode scanning |
+| [ERPLY Order Management](https://erply.com/order-management-e-commerce-page) | Order processing, invoicing and payments |
+| [ERPLY CRM](https://erply.com/crm-app) | Customer relationship management |
+| [ERPLY PIM](https://erply.com/pim) | Product information management |
+| [BT Beauty](https://btbeauty.eu) | Multilingual e-commerce platform |
+| [BT Toys](https://bttoys.eu/en) | E-commerce platform (in development) |
+| [Baldin Trade](https://baldintrade.eu/en) | Corporate website |
+| [VEST GRUPP](https://vestgrupp.ee) | Corporate website |
+
+## Professional Experience
+
+### ERPLY — Web Developer
+June 2024 – October 2026
+
+- ERP, retail and accounting SaaS development
+- Stocktaking, barcode scanning and inventory validation
+- Order, invoice and payment processing
+- Product information management and bulk data operations
+- REST and GraphQL API integrations
+- SQL-backed queries and business logic
+- PDF generation and workflow automation
+- Production debugging and performance improvements
+- Collaboration with QA, Product Managers and backend developers
+
+### Baldin Trade — Full-Stack Developer
+May 2026 – Present
+
+- Custom multi-store headless e-commerce architecture
+- Next.js storefronts, NestJS API and administration panel
+- Automated supplier integrations via REST, XML and CSV
+- EAN-based product matching
+- Automated price and inventory synchronization
+- Warehouse-aware shipping calculations
+- Payment integration and webhook processing
+- AI-powered product content enrichment
+- Background workers and asynchronous task processing
+- Production deployment, CI/CD and automated testing
+
+## Technical Skills
+
+| Area | Technologies |
+|---|---|
+| Frontend | React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, shadcn/ui |
+| Backend | Node.js, NestJS, REST APIs, GraphQL, Go Templates |
+| Databases | PostgreSQL, SQL, Redis, Supabase |
+| State Management | Zustand, Redux, TanStack Query |
+| Infrastructure | Docker Compose, Linux, Caddy, Cloudflare |
+| Automation | BullMQ, GitHub Actions, CI/CD |
+| Testing | Jest, Playwright, Postman |
+| AI Integration | OpenAI API, Anthropic API, Structured Outputs |
+| Data Analytics | Power BI, DAX, Power Query, Python, pandas, NumPy |
+
+## Education
+
+- **Bachelor's Degree — Frontend Development / Web Design**  
+  Estonian Entrepreneurship University of Applied Sciences, 2020–2024
+
+- **Data Analytics — Vali Andmetarkus!**  
+  BCS Koolitus, 2026 – Present
+
+## Languages
+
+- English — C1
+- Estonian — B2
+- Russian — Native
+
+## Contact
+
+- [LinkedIn](https://linkedin.com/in/vlad-baldin-4a8891143/)
+- [BT Beauty](https://btbeauty.eu)
+- [Baldin Trade](https://baldintrade.eu)
+
+Open to new professional opportunities from January 2027.
