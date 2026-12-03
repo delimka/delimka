@@ -18,7 +18,7 @@ I build full-stack applications, integrate APIs, automate business processes and
 | [BT Beauty](https://btbeauty.eu) | Multilingual e-commerce platform with admin dashboard |
 | [BT Toys](https://bttoys.eu/en) | E-commerce platform (in development) |
 | [Baldin Trade](https://baldintrade.eu/en) | Corporate website |
-| [ProPedicure](https://propedicure.ee/) | 	Product catalog & ordering website with admin dashboard |
+| [ProPedicure](https://propedicure.ee/) | Service website with admin dashboard |
 | [VEST GRUPP](https://vestgrupp.ee) | Product catalog & ordering website with admin dashboard |
 
 ## Professional Experience
