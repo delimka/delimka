@@ -20,6 +20,8 @@ I build full-stack applications, integrate APIs, automate business processes and
 | [Baldin Trade](https://baldintrade.eu/en) | Corporate website |
 | [ProPedicure](https://propedicure.ee/) | Service website with admin dashboard |
 | [VEST GRUPP](https://vestgrupp.ee) | Product catalog & ordering website with admin dashboard |
+| [Figr](https://figr-delima.web.app/et) | Product catalog & ordering website with admin dashboard |
+
 
 ## Professional Experience
 
