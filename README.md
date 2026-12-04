@@ -86,4 +86,5 @@ May 2026 – Present
 - [BT Beauty](https://btbeauty.eu)
 - [Baldin Trade](https://baldintrade.eu)
 - Email: https://vladbaldin58@gmail.com
+
 Open to new professional opportunities from January 2027.
