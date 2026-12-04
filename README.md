@@ -83,7 +83,6 @@ May 2026 – Present
 ## Contact
 
 - [LinkedIn](https://linkedin.com/in/vlad-baldin-4a8891143/)
-- [BT Beauty](https://btbeauty.eu)
 - [Baldin Trade](https://baldintrade.eu)
 - Email: vladbaldin58@gmail.com
 
