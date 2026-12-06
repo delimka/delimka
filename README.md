@@ -38,7 +38,7 @@ June 2024 – October 2026
 - Production debugging and performance improvements
 - Collaboration with QA, Product Managers and backend developers
 
-### Baldin Trade — Full-Stack Developer
+### BT Trade OÜ — Full-Stack Developer
 May 2026 – Present
 
 - Custom multi-store headless e-commerce architecture
