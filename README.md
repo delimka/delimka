@@ -17,7 +17,7 @@ I build full-stack applications, integrate APIs, automate business processes and
 | [ERPLY PIM](https://erply.com/pim) | Product information management |
 | [BT Beauty](https://btbeauty.eu) | Multilingual e-commerce platform with admin dashboard |
 | [BT Toys](https://bttoys.eu/en) | E-commerce platform (in development) |
-| [Baldin Trade](https://baldintrade.eu/en) | Corporate website |
+| [BT Trade](https://baldintrade.eu/en) | Corporate website |
 | [ProPedicure](https://propedicure.ee/) | Service website with admin dashboard |
 | [VEST GRUPP](https://vestgrupp.ee) | Product catalog & ordering website with admin dashboard |
 | [Figr](https://figr-delima.web.app/et) | 	Multilingual industrial website with product catalog |
@@ -83,7 +83,7 @@ May 2026 – Present
 ## Contact
 
 - [LinkedIn](https://linkedin.com/in/vlad-baldin-4a8891143/)
-- [Baldin Trade](https://baldintrade.eu)
+- [BT Trade](https://baldintrade.eu)
 - Email: vladbaldin58@gmail.com
 
 Open to new professional opportunities from January 2027.
