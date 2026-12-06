@@ -15,9 +15,9 @@ I build full-stack applications, integrate APIs, automate business processes and
 | [ERPLY Order Management](https://erply.com/order-management-e-commerce-page) | Order processing, invoicing and payments |
 | [ERPLY CRM](https://erply.com/crm-app) | Customer relationship management |
 | [ERPLY PIM](https://erply.com/pim) | Product information management |
+| [BT Trade](https://baldintrade.eu/en) | Corporate website |
 | [BT Beauty](https://btbeauty.eu) | Multilingual e-commerce platform with admin dashboard |
 | [BT Toys](https://bttoys.eu/en) | E-commerce platform (in development) |
-| [BT Trade](https://baldintrade.eu/en) | Corporate website |
 | [ProPedicure](https://propedicure.ee/) | Service website with admin dashboard |
 | [VEST GRUPP](https://vestgrupp.ee) | Product catalog & ordering website with admin dashboard |
 | [Figr](https://figr-delima.web.app/et) | 	Multilingual industrial website with product catalog |
