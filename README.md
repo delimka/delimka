@@ -16,8 +16,9 @@ I build full-stack applications, integrate APIs, automate business processes and
 | [ERPLY CRM](https://erply.com/crm-app) | Customer relationship management | Proprietary code |
 | [ERPLY PIM](https://erply.com/pim) | Product information management | Proprietary code |
 | [BT Trade](https://baldintrade.eu/en) | Corporate website | Private repository |
-| [BT Beauty](https://btbeauty.eu) | Multilingual e-commerce platform with admin dashboard | Private repository |
-| [BT Toys](https://bttoys.eu/en) | E-commerce platform (in development) | Private repository |
+| Multi-store Commerce Platform | Headless e-commerce: multi-store, multi-supplier (Next.js, NestJS, PostgreSQL) | [Architecture & API](https://github.com/delimka/BT-e-commerce-platform-showcase) |
+| [BT Beauty](https://btbeauty.eu) | Beauty store on the platform above (EN/ET/RU) | Private repository |
+| [BT Toys](https://bttoys.eu/en) | Toy store on the same platform (in development) | Private repository |
 | [ProPedicure](https://propedicure.ee/) | Service website with admin dashboard | [GitHub](https://github.com/delimka/proPedicure) |
 | [VEST GRUPP](https://vestgrupp.ee) | Product catalog & ordering website with admin dashboard | Private repository |
 | [Figr](https://figr-delima.web.app/et) | Multilingual industrial website with product catalog | [Frontend](https://github.com/delimka/Figr) |
