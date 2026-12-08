@@ -21,7 +21,7 @@ I build full-stack applications, integrate APIs, automate business processes and
 | [BT Toys](https://bttoys.eu/en) | Toy store on the same platform (in development) | Private repository |
 | [ProPedicure](https://propedicure.ee/) | Service website with admin dashboard | [GitHub](https://github.com/delimka/proPedicure) |
 | [VEST GRUPP](https://vestgrupp.ee) | Product catalog & ordering website with admin dashboard | Private repository |
-| [Figr](https://figr-delima.web.app/et) | Multilingual industrial website with product catalog | [Frontend](https://github.com/delimka/Figr) |
+| [Figr](https://figr-delima.web.app/et) | Multilingual industrial website with product catalog | [GitHub](https://github.com/delimka/Figr) |
 
 
 ## Professional Experience
