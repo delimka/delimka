@@ -3,7 +3,7 @@
 
 **Full-Stack Developer | ERP & E-commerce | Data Analytics**
 
-Software developer based in Estonia with 4+ years of development experience, including 2.5 years working on commercial ERP and retail applications.
+Software developer based in Estonia with 4+ years of development experience, including 3+ years working on commercial ERP and retail applications.
 
 I build full-stack applications, integrate APIs, automate business processes and work with complex data-driven systems.
 
