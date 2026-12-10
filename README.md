@@ -30,8 +30,8 @@ I build full-stack applications, integrate APIs, automate business processes and
 
 | Project | Area | Repository |
 |---|---|---|
-| [ProPedicure](https://propedicure.ee/) | Service website with admin dashboard | [GitHub](https://github.com/delimka/proPedicure) |
-| [VEST GRUPP](https://vestgrupp.ee) | Product catalog and ordering website with admin dashboard | Private repository |
+| [ProPedicure](https://propedicure.ee/) | Service website with booking and individual admin dashboard | [GitHub](https://github.com/delimka/proPedicure) |
+| [VEST GRUPP](https://vestgrupp.ee) | Product catalog and ordering website with individual admin dashboard | Private repository |
 | [Figr](https://figr-delima.web.app/et) | Industrial website with product catalog | [GitHub](https://github.com/delimka/Figr) |
 
 ## Professional Experience
