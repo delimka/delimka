@@ -7,7 +7,7 @@ Software developer based in Estonia with 4+ years of development experience, inc
 
 I build full-stack applications, integrate APIs, automate business processes and work with complex data-driven systems.
 
-## Commercial and Non-Commercial Projects
+## Professional Projects
 
 | Project | Area | Repository |
 |---|---|---|
@@ -16,13 +16,23 @@ I build full-stack applications, integrate APIs, automate business processes and
 | [ERPLY CRM](https://erply.com/crm-app) | Customer relationship management | Proprietary code |
 | [ERPLY PIM](https://erply.com/pim) | Product information management | Proprietary code |
 | [BT Trade](https://baldintrade.eu/en) | Corporate website | Private repository |
-| Multi-store Commerce Platform | Headless e-commerce: multi-store, multi-supplier (Next.js, NestJS, PostgreSQL) | [Architecture & API](https://github.com/delimka/BT-e-commerce-platform-showcase) |
-| [BT Beauty](https://btbeauty.eu) | Beauty store on the platform above | Private repository |
-| [BT Toys](https://bttoys.eu/en) | Toy store on the same platform (in development) | Private repository |
+| Multi-store Commerce Platform | Headless multi-store, multi-supplier e-commerce platform (Next.js, NestJS, PostgreSQL) | [Architecture & API](https://github.com/delimka/BT-e-commerce-platform-showcase) |
+| [BT Beauty](https://btbeauty.eu) | Beauty e-commerce store | Private repository |
+| [BT Toys](https://bttoys.eu/en) | Toy e-commerce store (in development) | Private repository |
+
+## Independent Ventures & Products
+
+| Project | Area | Repository |
+|---|---|---|
+| BT Labs | AI-driven software studio powered by multi-agent systems for autonomous application development | [GitHub](https://github.com/delimka/BT-labs) |
+
+## Client & Freelance Projects
+
+| Project | Area | Repository |
+|---|---|---|
 | [ProPedicure](https://propedicure.ee/) | Service website with admin dashboard | [GitHub](https://github.com/delimka/proPedicure) |
-| [VEST GRUPP](https://vestgrupp.ee) | Product catalog & ordering website with admin dashboard | Private repository |
+| [VEST GRUPP](https://vestgrupp.ee) | Product catalog and ordering website with admin dashboard | Private repository |
 | [Figr](https://figr-delima.web.app/et) | Industrial website with product catalog | [GitHub](https://github.com/delimka/Figr) |
-| BT Labs | BT Labs is a software studio where the "employees" are AI agents and I'm the owner CEO and founder.| [GitHub](https://github.com/delimka/BT-labs) |
 
 ## Professional Experience
 
