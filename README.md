@@ -22,7 +22,7 @@ I build full-stack applications, integrate APIs, automate business processes and
 | [ProPedicure](https://propedicure.ee/) | Service website with admin dashboard | [GitHub](https://github.com/delimka/proPedicure) |
 | [VEST GRUPP](https://vestgrupp.ee) | Product catalog & ordering website with admin dashboard | Private repository |
 | [Figr](https://figr-delima.web.app/et) | Industrial website with product catalog | [GitHub](https://github.com/delimka/Figr) |
-
+| BT Labs | BT Labs is a software studio where the "employees" are AI agents and I'm the owner CEO and founder.| [GitHub](https://github.com/delimka/BT-labs) |
 
 ## Professional Experience
 
