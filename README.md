@@ -26,7 +26,7 @@ I build full-stack applications, integrate APIs, automate business processes and
 |---|---|---|
 | BT Labs | AI-driven software studio powered by multi-agent systems for autonomous application development | [GitHub](https://github.com/delimka/BT-labs) |
 | BT-expo-starter | Template every Android app from my studio, BT Labs, starts from | [GitHub](https://github.com/delimka/BT-expo-starter) |
-| BT Labs | A shared handoff file that every agent reads and updates, and a small runner that moves a task from Claude Code to Codex CLI (or the other way) when one of them runs out of quota. | [GitHub](https://github.com/delimka/BT-agent-handoff) |
+| BT-agent-handoff | A shared handoff file that every agent reads and updates, and a small runner that moves a task from Claude Code to Codex CLI (or the other way) when one of them runs out of quota. | [GitHub](https://github.com/delimka/BT-agent-handoff) |
 
 ## Client & Freelance Projects
 
