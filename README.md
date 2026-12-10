@@ -7,7 +7,7 @@ Software developer based in Estonia with 4+ years of development experience, inc
 
 I build full-stack applications, integrate APIs, automate business processes and work with complex data-driven systems.
 
-## Professional Projects
+## Some Commercial Projects
 
 | Project | Area | Repository |
 |---|---|---|
